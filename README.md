@@ -31,6 +31,10 @@ The firmware is written in AVR C. I used separate drivers for GPIO, timers, inte
 
 The ultrasonic sensor uses timer and external interrupt callbacks to measure the echo pulse. The servo is controlled with PWM, and the motor direction is controlled through four output pins.
 
+## Demo Video
+
+https://youtu.be/VBj9RqkMqNg?si=wWDf1tBFDqzWFoyj
+
 ## Author
 
 Abd El Rahman Sidky
