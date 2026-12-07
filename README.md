@@ -31,18 +31,6 @@ The firmware is written in AVR C. I used separate drivers for GPIO, timers, inte
 
 The ultrasonic sensor uses timer and external interrupt callbacks to measure the echo pulse. The servo is controlled with PWM, and the motor direction is controlled through four output pins.
 
-## Connections
-
-The pin assignments are defined in `Autonomous_Car_Config.h`. The servo PWM output is configured on PD7 in the code.
-
-- Ultrasonic trigger: [pin]
-- Ultrasonic echo: [pin]
-- Servo PWM: PD7
-- Motor driver inputs: [pins]
-- Buzzer: [pin]
-- LCD: [pins]
-- Microcontroller clock: [frequency]
-
 ## Demo Video
 
 [Add the demo video link or repository path here.]
