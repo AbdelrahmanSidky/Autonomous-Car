@@ -15,15 +15,15 @@ I designed the PCB, programmed the AVR microcontroller in C, and assembled the c
 
 ## Hardware
 
-- AVR microcontroller: [model]
+- AVR microcontroller
 - Custom-designed PCB
-- Ultrasonic sensor: [model]
-- Servo motor: [model]
-- Motor driver: [model]
+- Ultrasonic sensor
+- Servo motor
+- Motor driver
 - RC car chassis and DC motors
 - Buzzer
 - LCD
-- Battery: [type and voltage]
+- Battery
 
 ## Software
 
